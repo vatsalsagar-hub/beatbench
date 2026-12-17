@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BeatBench · Rhythm sketchpad</title><link rel="stylesheet" href="style.css"></head>
+<body><main><header><span class="tag">BEATBENCH / 01</span><h1>Find the groove<span>.</span></h1><p>A pocket rhythm sketchpad. No samples, accounts or uploads.</p></header>
+<section aria-label="Transport" class="panel controls"><button id="play" class="primary" aria-pressed="false">▶ Play</button>
+<label>Tempo <output id="bpmValue"></output><input id="bpm" type="range" min="50" max="190"></label>
+<label>Swing <output id="swingValue"></output><input id="swing" type="range" min="0" max="65"></label>
+<label>Length <select id="bars"><option value="1">1 bar</option><option value="2">2 bars</option></select></label></section>
+<section class="panel" aria-label="Beat editor"><div class="top"><h2>Step sequencer</h2><span>4/4 · 16 STEPS / BAR</span></div><div id="grid" aria-label="Drum steps"></div><p class="hint">Click a step or use Tab and arrow keys to move; press Space to toggle.</p></section>
+<section class="controls footer" aria-label="Pattern controls"><button id="demo">Load starter beat</button><button id="clear">Clear steps</button><label>WAV repeats <select id="repeats"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+        <button id="wav" type="button">Export WAV</button>
+        <button id="save">Export JSON</button><button id="import">Import JSON</button><input id="file" type="file" accept=".json,application/json" hidden></section>
+<p id="status" role="status">Edits are saved locally in this browser.</p></main><script type="module" src="src/app.mjs"></script></body></html>
